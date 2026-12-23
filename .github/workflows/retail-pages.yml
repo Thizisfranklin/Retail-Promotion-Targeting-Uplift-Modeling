@@ -1,4 +1,4 @@
-name: Deploy Retail Intelligence Studio
+name: Deploy The Email Effect
 on:
   workflow_dispatch:
   push:

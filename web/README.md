@@ -1,4 +1,4 @@
-# Retail Intelligence Studio
+# The Email Effect
 
 A React + TypeScript frontend for Franklin Osualaaham's Retail Promotion Targeting & Uplift Modeling project.
 

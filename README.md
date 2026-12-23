@@ -1,8 +1,8 @@
-# Retail Intelligence Studio
+# The Email Effect
 
 **Can a marketing email convince someone to buy—or would they have bought anyway?**
 
-**[Explore the React experience (source)](web/) · [Original Streamlit dashboard](https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/)**
+**[Explore the live interactive experience](https://thizisfranklin.github.io/Retail-Promotion-Targeting-Uplift-Modeling/) · [React source](web/) · [Original Streamlit dashboard](https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/)**
 
 I explored this question using [Kevin Hillstrom's email experiment](https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html). In 2008, **64,000 customers** were randomly assigned to receive a men's merchandise email, a women's merchandise email, or no email. Their purchases, website visits, and spending were recorded over the next two weeks.
 
@@ -12,7 +12,7 @@ I explored this question using [Kevin Hillstrom's email experiment](https://blog
 
 I used **Python and SQL** to prepare the data and compare each email campaign with the no-email group. Then I trained a simple **uplift model** to explore a trickier question: *can we identify people who are more likely to buy **because of** an email, rather than people who were already likely to buy?*
 
-I developed the original **Streamlit** dashboard and extended it into **Retail Intelligence Studio**, a guided React experience for both technical and non-technical audiences. Visitors can run an illustrative randomized assignment, compare email and no-email results, translate percentage points into estimated additional buyers, investigate segments, evaluate targeting at equal email budgets, and export a plain-language decision brief.
+I developed the original **Streamlit** dashboard and extended it into **The Email Effect**, a guided React experience for both technical and non-technical audiences. Visitors can run an illustrative randomized assignment, compare email and no-email results, translate percentage points into estimated additional buyers, investigate segments, evaluate targeting at equal email budgets, and export a plain-language decision brief.
 
 ## What I found
 
