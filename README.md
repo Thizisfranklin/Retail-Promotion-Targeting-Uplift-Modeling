@@ -1,8 +1,8 @@
-# Retail Marketing Intelligence
+# Retail Intelligence Studio
 
 **Can a marketing email convince someone to buy—or would they have bought anyway?**
 
-**[Explore the live dashboard ↗](https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/)**
+**[Explore the React experience (source)](web/) · [Original Streamlit dashboard](https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/)**
 
 I explored this question using [Kevin Hillstrom's email experiment](https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html). In 2008, **64,000 customers** were randomly assigned to receive a men's merchandise email, a women's merchandise email, or no email. Their purchases, website visits, and spending were recorded over the next two weeks.
 
@@ -12,7 +12,7 @@ I explored this question using [Kevin Hillstrom's email experiment](https://blog
 
 I used **Python and SQL** to prepare the data and compare each email campaign with the no-email group. Then I trained a simple **uplift model** to explore a trickier question: *can we identify people who are more likely to buy **because of** an email, rather than people who were already likely to buy?*
 
-I put the analysis into an interactive **Streamlit** dashboard. You can explore campaign results, compare customer groups, and test how model-based targeting compares with selecting customers at random.
+I developed the original **Streamlit** dashboard and extended it into **Retail Intelligence Studio**, a guided React experience for both technical and non-technical audiences. Visitors can run an illustrative randomized assignment, compare email and no-email results, translate percentage points into estimated additional buyers, investigate segments, evaluate targeting at equal email budgets, and export a plain-language decision brief.
 
 ## What I found
 
@@ -31,7 +31,17 @@ But **the uplift model didn't show a clear advantage over random targeting** on 
 
 ## Try it yourself
 
-The **[live dashboard](https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/)** has interactive charts and explanations. To run the analysis from this repository:
+Run the React studio from the repository:
+
+```bash
+cd web
+npm ci
+npm run dev
+```
+
+The website uses only audited aggregate results from the original analytical pipeline. The guided assignment demo and budget scenarios are illustrative; they do not represent a new live experiment. See [frontend documentation](web/README.md) for the build and data export.
+
+The original **[Streamlit dashboard](https://retail-promotion-targeting-uplift-modeling-jdjd8epuvzztn6kxjpe.streamlit.app/)** has interactive charts and explanations. To run the analysis from this repository:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -42,4 +52,4 @@ python -m streamlit run app.py
 
 Want to understand or check the work? I wrote a short [walkthrough and independent audit guide](docs/understand-and-check.md). The raw customer data isn't stored in this repository.
 
-**Tools:** Python, pandas, SQL (SQLite), scikit-learn, SciPy, Streamlit, and Plotly.
+**Tools:** Python, pandas, SQL (SQLite), scikit-learn, SciPy, Streamlit, Plotly, React, TypeScript, Vite, Tailwind CSS, Motion, React Flow, and Recharts.
