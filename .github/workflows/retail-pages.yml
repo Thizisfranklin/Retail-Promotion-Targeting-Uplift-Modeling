@@ -1,4 +1,4 @@
-name: Deploy The Email Effect
+name: Deploy Send or Skip
 on:
   workflow_dispatch:
   push:

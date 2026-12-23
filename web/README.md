@@ -1,4 +1,4 @@
-# The Email Effect
+# Send or Skip?
 
 A React + TypeScript frontend for Franklin Osualaaham's Retail Promotion Targeting & Uplift Modeling project.
 
